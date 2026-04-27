@@ -1,0 +1,56 @@
+{
+  "nodes": [
+    { "name": "LGU Depot (MSU Area)", "lat": 6.1104, "lng": 125.1716, "type": "depot" },
+
+    { "name": "MSU Main Gate", "lat": 6.1108, "lng": 125.1725, "type": "intersection" },
+    { "name": "MSU Campus Center", "lat": 6.1115, "lng": 125.1732, "type": "intersection" },
+
+    { "name": "Apopong Center", "lat": 6.1348, "lng": 125.1750, "type": "area" },
+    { "name": "Apopong West Boundary", "lat": 6.1335, "lng": 125.1705, "type": "intersection" },
+
+    { "name": "Makar River West Point", "lat": 6.1320, "lng": 125.1698, "type": "river" },
+    { "name": "Makar River East Point", "lat": 6.1322, "lng": 125.1785, "type": "river" },
+
+    { "name": "Calumpang Edge", "lat": 6.1185, "lng": 125.1850, "type": "area" },
+
+    { "name": "Airport Terminal", "lat": 6.0905, "lng": 125.1652, "type": "depot" },
+    { "name": "Airport Perimeter Road", "lat": 6.0920, "lng": 125.1670, "type": "intersection" },
+
+    { "name": "Prk 1", "lat": 6.1120, "lng": 125.1720, "type": "bin" },
+    { "name": "Prk 2", "lat": 6.1118, "lng": 125.1738, "type": "bin" },
+    { "name": "Prk 3", "lat": 6.1102, "lng": 125.1745, "type": "bin" },
+    { "name": "Prk 4", "lat": 6.1090, "lng": 125.1735, "type": "bin" },
+
+    { "name": "Prk 5", "lat": 6.1130, "lng": 125.1728, "type": "bin" },
+    { "name": "Prk 6", "lat": 6.1135, "lng": 125.1738, "type": "bin" },
+    { "name": "Prk 7", "lat": 6.1140, "lng": 125.1745, "type": "bin" },
+    { "name": "Prk 8", "lat": 6.1145, "lng": 125.1752, "type": "bin" },
+
+    { "name": "Prk 9", "lat": 6.1125, "lng": 125.1710, "type": "bin" },
+    { "name": "Prk 10", "lat": 6.1138, "lng": 125.1708, "type": "bin" },
+    { "name": "Prk 11", "lat": 6.1150, "lng": 125.1715, "type": "bin" },
+    { "name": "Prk 12", "lat": 6.1095, "lng": 125.1720, "type": "bin" },
+
+    { "name": "Prk 13", "lat": 6.1085, "lng": 125.1710, "type": "bin" },
+    { "name": "Prk 14", "lat": 6.1088, "lng": 125.1725, "type": "bin" },
+    { "name": "Prk 15", "lat": 6.1078, "lng": 125.1730, "type": "bin" },
+
+    { "name": "Prk 16", "lat": 6.1165, "lng": 125.1720, "type": "bin" },
+    { "name": "Prk 17", "lat": 6.1168, "lng": 125.1735, "type": "bin" },
+    { "name": "Prk 18", "lat": 6.1175, "lng": 125.1740, "type": "bin" },
+
+    { "name": "Prk 19", "lat": 6.1155, "lng": 125.1705, "type": "bin" },
+    { "name": "Prk 20", "lat": 6.1160, "lng": 125.1718, "type": "bin" },
+
+    { "name": "Prk 21", "lat": 6.1170, "lng": 125.1725, "type": "bin" },
+    { "name": "Prk 22", "lat": 6.1328, "lng": 125.1735, "type": "bin" },
+    { "name": "Prk 23", "lat": 6.1210, "lng": 125.1840, "type": "bin" },
+    { "name": "Prk 24", "lat": 6.1235, "lng": 125.1820, "type": "bin" },
+
+    { "name": "Prk 25 (Central Cluster)", "lat": 6.1110, "lng": 125.1730, "type": "bin" },
+    { "name": "Prk 26 (North Edge)", "lat": 6.1355, "lng": 125.1765, "type": "bin" },
+
+    { "name": "Prk 28", "lat": 6.1280, "lng": 125.1685, "type": "bin" },
+    { "name": "Prk 29", "lat": 6.1295, "lng": 125.1670, "type": "bin" }
+  ]
+}

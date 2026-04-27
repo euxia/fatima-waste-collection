@@ -1,0 +1,34 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+
+# Environment Variables (Secrets)
+.env
+.flaskenv
+
+# Local Database (if using SQLite)
+*.db
+*.sqlite
+
+# Distribution / Build
+dist/
+build/
+*.egg-info/
+
+# Unit test / coverage reports
+.pytest_cache/
+htmlcov/
+.coverage
+
+# Instance folder (Flask specific for local config)
+instance/
+
+# Log files
+*.log
