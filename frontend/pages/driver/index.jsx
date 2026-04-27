@@ -164,7 +164,7 @@ export default function DriverPage() {
       {/* Road Blockage Modal */}
       {blockedRoad && (
         <div style={{
-          position: 'absolute',
+          position: 'fixed',
           top: '50%',
           left: '50%',
           transform: 'translate(-50%, -50%)',

@@ -1,22 +1,11 @@
-from flask import Blueprint, jsonify, request, session
+from flask import Blueprint, jsonify, request
 from extensions import db
 from models import Node, Edge, CollectionLog, User
-from functools import wraps
 
 admin_bp = Blueprint('admin', __name__)
 
-# Admin-only decorator
-def admin_required(f):
-    @wraps(f)
-    def decorated(*args, **kwargs):
-        if session.get('role') != 'admin':
-            return jsonify({'error': 'Admin access required'}), 403
-        return f(*args, **kwargs)
-    return decorated
-
 # --- GET ALL DRIVERS ---
 @admin_bp.route('/drivers', methods=['GET'])
-@admin_required
 def get_drivers():
     drivers = User.query.filter_by(role='driver').all()
     return jsonify([{
@@ -27,7 +16,6 @@ def get_drivers():
 
 # --- GET DRIVER COLLECTION HISTORY ---
 @admin_bp.route('/drivers/<int:driver_id>/history', methods=['GET'])
-@admin_required
 def get_driver_history(driver_id):
     logs = CollectionLog.query.filter_by(driver_id=driver_id).order_by(CollectionLog.collected_at.desc()).all()
     return jsonify([{
@@ -40,7 +28,6 @@ def get_driver_history(driver_id):
 
 # --- GET PERFORMANCE METRICS ---
 @admin_bp.route('/metrics', methods=['GET'])
-@admin_required
 def get_metrics():
     all_logs = CollectionLog.query.all()
     total_collections = len(all_logs)
@@ -62,7 +49,6 @@ def get_metrics():
 
 # --- BULK PIN BINS FROM JSON ---
 @admin_bp.route('/bins/bulk', methods=['POST'])
-@admin_required
 def bulk_pin_bins():
     """Add multiple bins from coordinates array"""
     data = request.json
@@ -84,7 +70,6 @@ def bulk_pin_bins():
 
 # --- GET ROAD NETWORK HEALTH ---
 @admin_bp.route('/roads/health', methods=['GET'])
-@admin_required
 def get_roads_health():
     edges = Edge.query.all()
     total = len(edges)
@@ -99,7 +84,6 @@ def get_roads_health():
 
 # --- EXPORT DAILY REPORT ---
 @admin_bp.route('/reports/daily', methods=['GET'])
-@admin_required
 def daily_report():
     from datetime import date as date_class
     today = request.args.get('date', date_class.today())

@@ -39,6 +39,15 @@ const driverLocationIcon = L.divIcon({
   className: '', iconSize: [24, 24], iconAnchor: [12, 12]
 })
 
+const pinMarkerIcon = L.divIcon({
+  html: `<div style="
+    background:#f59e0b; color:white; border-radius:50%;
+    width:32px; height:32px; display:flex; align-items:center;
+    justify-content:center; font-size:18px; border:3px solid white;
+    box-shadow:0 2px 8px rgba(245,158,11,0.6);">📍</div>`,
+  className: '', iconSize: [32, 32], iconAnchor: [16, 32]
+})
+
 // Auto-fit map to route bounds
 function FitBounds({ route }) {
   const map = useMap()
@@ -58,7 +67,8 @@ export default function MapView({
   mode = 'admin',
   collectedBins = [],
   driverLocation = null,
-  onMapClick = null
+  onMapClick = null,
+  pinnedLocation = null
 }) {
   // Barangay Fatima, General Santos City
   const center = [6.074, 125.114]
@@ -170,6 +180,19 @@ export default function MapView({
               <strong>You are here</strong>
               <br />
               Updated just now
+            </Popup>
+          </Marker>
+        )}
+
+        {/* Pinned location for new bin (admin mode) */}
+        {pinnedLocation && mode === 'admin' && (
+          <Marker position={[pinnedLocation.lat, pinnedLocation.lng]} icon={pinMarkerIcon}>
+            <Popup>
+              <strong>New Bin Location</strong>
+              <br />
+              {pinnedLocation.lat.toFixed(4)}, {pinnedLocation.lng.toFixed(4)}
+              <br />
+              <small style={{ color: '#94a3b8' }}>Enter bin name in sidebar</small>
             </Popup>
           </Marker>
         )}

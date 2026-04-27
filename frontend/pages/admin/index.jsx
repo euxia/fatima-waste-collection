@@ -384,10 +384,11 @@ export default function AdminDashboard() {
           route={route} 
           mode="admin"
           onMapClick={handleMapClick}
+          pinnedLocation={pinnedCoords}
         />
         {pinningMode && (
           <div style={{
-            position: 'absolute',
+            position: 'fixed',
             top: '20px',
             right: '20px',
             background: '#1e293b',
@@ -396,9 +397,10 @@ export default function AdminDashboard() {
             padding: '12px 16px',
             fontSize: '12px',
             color: 'white',
-            fontWeight: '600'
+            fontWeight: '600',
+            zIndex: 100
           }}>
-            Click map to pin bin location
+            📍 Click map to pin bin location
           </div>
         )}
       </div>
