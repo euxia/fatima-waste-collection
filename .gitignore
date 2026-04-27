@@ -1,0 +1,51 @@
+# ===== Python / Flask =====
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+*.pyd
+
+venv/
+.venv/
+env/
+ENV/
+
+*.db
+*.sqlite
+instance/
+.pytest_cache/
+.coverage
+htmlcov/
+
+.env
+.flaskenv
+
+# ===== Backend specific =====
+backend/venv/
+backend/__pycache__/
+backend/instance/
+backend/*.db
+backend/data/*.db
+
+# ===== Next.js / Node =====
+node_modules/
+.next/
+out/
+dist/
+build/
+
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+
+# ===== Logs =====
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ===== OS / Editor =====
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
